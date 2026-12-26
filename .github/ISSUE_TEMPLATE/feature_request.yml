@@ -1,0 +1,21 @@
+name: Idea
+description: Something Rust Rally could do or do better.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Rust Rally always keeps a classic mode that plays exactly like the original game, so new things come as options
+        beside it, like the wide picture.
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: What would you like, and why?
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: Other games that do it well, pictures, or how it could work.

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Rust Rally
+Comment=An open source re-implementation of Death Rally (1996), with the files of the original game
+Exec=rustrally
+Icon=rustrally
+Categories=Game;ActionGame;
+Terminal=false

@@ -1,0 +1,19 @@
+/target/
+
+# The files of the original game, saved games, settings, logs and screenshots: they never belong here
+*.BPA
+*.bpa
+*.HAF
+*.haf
+*.BPK
+*.PAL
+*.CMF
+*.s3m
+*.xm
+*.SG*
+*.SW*
+*.CFG
+*.cfg
+DR-*.BMP
+/logs/
+/Debug/
